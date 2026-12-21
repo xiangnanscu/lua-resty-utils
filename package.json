@@ -14,5 +14,5 @@
     "test": "yarn resty -I spec test/busted.lua -o TAP"
   },
   "author": "",
-  "license": "MIT"
+  "license": "SEE LICENSE IN LICENSE"
 }
